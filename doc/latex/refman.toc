@@ -1,0 +1,67 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}Árbol AVL (C++) }{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Características}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Estructura del proyecto}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Documentación}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Ejecución}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Autora}{2}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Maestro}{2}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Materia y Programa Académico}{2}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Fecha}{2}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Análisis }{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Cuestiones}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Uso del factor de balance (balance factor)}{3}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Diferencia en rendimientos entre un árbol ABB y un árbol AVL}{4}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Pruebas }{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Resultados de Pruebas}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Bibliografía }{15}{chapter.4}%
+\contentsline {chapter}{\numberline {5}Directory Hierarchy}{17}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Directories}{17}{section.5.1}%
+\contentsline {chapter}{\numberline {6}Class Index}{19}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Class List}{19}{section.6.1}%
+\contentsline {chapter}{\numberline {7}File Index}{21}{chapter.7}%
+\contentsline {section}{\numberline {7.1}File List}{21}{section.7.1}%
+\contentsline {chapter}{\numberline {8}Directory Documentation}{23}{chapter.8}%
+\contentsline {section}{\numberline {8.1}headers Directory Reference}{23}{section.8.1}%
+\contentsline {section}{\numberline {8.2}src Directory Reference}{23}{section.8.2}%
+\contentsline {chapter}{\numberline {9}Class Documentation}{25}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Arbol\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Avl$<$ T $>$ Class Template Reference}{25}{section.9.1}%
+\contentsline {subsection}{\numberline {9.1.1}Detailed Description}{25}{subsection.9.1.1}%
+\contentsline {subsection}{\numberline {9.1.2}Constructor \& Destructor Documentation}{25}{subsection.9.1.2}%
+\contentsline {subsubsection}{\numberline {9.1.2.1}ArbolAvl()}{25}{subsubsection.9.1.2.1}%
+\contentsline {subsubsection}{\numberline {9.1.2.2}$\sim $ArbolAvl()}{26}{subsubsection.9.1.2.2}%
+\contentsline {subsection}{\numberline {9.1.3}Member Function Documentation}{26}{subsection.9.1.3}%
+\contentsline {subsubsection}{\numberline {9.1.3.1}arbolVacio()}{26}{subsubsection.9.1.3.1}%
+\contentsline {subsubsection}{\numberline {9.1.3.2}insertarNodo()}{26}{subsubsection.9.1.3.2}%
+\contentsline {subsubsection}{\numberline {9.1.3.3}ordenIn()}{27}{subsubsection.9.1.3.3}%
+\contentsline {subsubsection}{\numberline {9.1.3.4}verArbol()}{27}{subsubsection.9.1.3.4}%
+\contentsline {section}{\numberline {9.2}Nodo$<$ T $>$ Class Template Reference}{27}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Detailed Description}{28}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Constructor \& Destructor Documentation}{28}{subsection.9.2.2}%
+\contentsline {subsubsection}{\numberline {9.2.2.1}Nodo()}{28}{subsubsection.9.2.2.1}%
+\contentsline {subsection}{\numberline {9.2.3}Member Data Documentation}{28}{subsection.9.2.3}%
+\contentsline {subsubsection}{\numberline {9.2.3.1}altura}{28}{subsubsection.9.2.3.1}%
+\contentsline {subsubsection}{\numberline {9.2.3.2}nodo\_der}{29}{subsubsection.9.2.3.2}%
+\contentsline {subsubsection}{\numberline {9.2.3.3}nodo\_izq}{29}{subsubsection.9.2.3.3}%
+\contentsline {subsubsection}{\numberline {9.2.3.4}valor}{29}{subsubsection.9.2.3.4}%
+\contentsline {chapter}{\numberline {10}File Documentation}{31}{chapter.10}%
+\contentsline {section}{\numberline {10.1}headers/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}avl.h File Reference}{31}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Detailed Description}{31}{subsection.10.1.1}%
+\contentsline {section}{\numberline {10.2}avl.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{32}{section.10.2}%
+\contentsline {section}{\numberline {10.3}headers/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}nodo.h File Reference}{32}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Detailed Description}{32}{subsection.10.3.1}%
+\contentsline {section}{\numberline {10.4}nodo.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{33}{section.10.4}%
+\contentsline {section}{\numberline {10.5}README.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}md File Reference}{33}{section.10.5}%
+\contentsline {section}{\numberline {10.6}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}avl.cpp File Reference}{33}{section.10.6}%
+\contentsline {subsection}{\numberline {10.6.1}Detailed Description}{33}{subsection.10.6.1}%
+\contentsline {section}{\numberline {10.7}avl.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{33}{section.10.7}%
+\contentsline {section}{\numberline {10.8}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}main.cpp File Reference}{36}{section.10.8}%
+\contentsline {subsection}{\numberline {10.8.1}Detailed Description}{36}{subsection.10.8.1}%
+\contentsline {subsection}{\numberline {10.8.2}Function Documentation}{37}{subsection.10.8.2}%
+\contentsline {subsubsection}{\numberline {10.8.2.1}main()}{37}{subsubsection.10.8.2.1}%
+\contentsline {subsubsection}{\numberline {10.8.2.2}menu()}{37}{subsubsection.10.8.2.2}%
+\contentsline {section}{\numberline {10.9}main.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{38}{section.10.9}%
+\contentsline {section}{\numberline {10.10}src/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}nodo.cpp File Reference}{39}{section.10.10}%
+\contentsline {subsection}{\numberline {10.10.1}Detailed Description}{39}{subsection.10.10.1}%
+\contentsline {section}{\numberline {10.11}nodo.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{39}{section.10.11}%
+\contentsline {chapter}{Index}{41}{section*.20}%

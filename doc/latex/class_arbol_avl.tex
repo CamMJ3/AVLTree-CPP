@@ -1,0 +1,193 @@
+\doxysection{Arbol\+Avl\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{class_arbol_avl}{}\label{class_arbol_avl}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+
+
+{\ttfamily \+\#include $<$avl.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_arbol_avl_a4f24f0639a769b26e8587fe5e358b0fe}{Arbol\+Avl}} ()
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa la estructura de un árbol AVL vacío. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_arbol_avl_a223886daec601a7214352caa11230d27}{\texorpdfstring{$\sim$}{\string~}\+Arbol\+Avl}} ()
+\begin{DoxyCompactList}\small\item\em Libera la memoria dinámica asignada a los elementos del árbol AVL. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_arbol_avl_af0773fee1fe8f47151a74e2a900cb773}{arbol\+Vacio}} ()
+\begin{DoxyCompactList}\small\item\em Confirma si hay o no nodos existentes en el árbol. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_arbol_avl_ac2bb4864bdaefd4899e52fdf874d59d9}{insertar\+Nodo}} (const T \&dato)
+\begin{DoxyCompactList}\small\item\em Agrega un nuevo nodo con un valor determinado. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_arbol_avl_ae84e9cbb54aea675486dbbcd0e80d21e}{orden\+In}} () const
+\begin{DoxyCompactList}\small\item\em Imprime el recorrido in-\/orden de los nodos del árbol. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_arbol_avl_ac1c7b08fd62bf7d5054b85c5b9316d82}{ver\+Arbol}} () const
+\begin{DoxyCompactList}\small\item\em Imprime la representación visual del árbol. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class Arbol\+Avl$<$ T $>$}
+
+
+Definition at line \doxymbox{\hyperlink{avl_8h_source_l00019}{19}} of file \doxymbox{\hyperlink{avl_8h_source}{avl.\+h}}.
+
+
+
+\label{doc-constructors}
+\Hypertarget{class_arbol_avl_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_arbol_avl_a4f24f0639a769b26e8587fe5e358b0fe}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}!ArbolAvl@{ArbolAvl}}
+\index{ArbolAvl@{ArbolAvl}!ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ArbolAvl()}{ArbolAvl()}}
+{\footnotesize\ttfamily \label{class_arbol_avl_a4f24f0639a769b26e8587fe5e358b0fe} 
+template$<$typename T$>$ \\
+\doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}}$<$ T $>$::\+\+Arbol\+Avl (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor que inicializa la estructura de un árbol AVL vacío. 
+
+La raíz del árbol se inicializa como nullptr, lo cual indica que está vacío. 
+
+Definition at line \doxymbox{\hyperlink{avl_8cpp_source_l00278}{278}} of file \doxymbox{\hyperlink{avl_8cpp_source}{avl.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00279\ \{}
+\DoxyCodeLine{00280\ \ \ \ \ raiz\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00281\ \}}
+
+\end{DoxyCode}
+\Hypertarget{class_arbol_avl_a223886daec601a7214352caa11230d27}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}!````~ArbolAvl@{\texorpdfstring{$\sim$}{\string~}ArbolAvl}}
+\index{````~ArbolAvl@{\texorpdfstring{$\sim$}{\string~}ArbolAvl}!ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}ArbolAvl()}{\string~ArbolAvl()}}
+{\footnotesize\ttfamily \label{class_arbol_avl_a223886daec601a7214352caa11230d27} 
+template$<$typename T$>$ \\
+\doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}}$<$ T $>$::\+\texorpdfstring{$\sim$}{\string~}\doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}} (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Libera la memoria dinámica asignada a los elementos del árbol AVL. 
+
+Utilizando la función privada para la eliminación de nodos, se logra liberar los recursos asignados a la estructura de datos del árbol. 
+
+Definition at line \doxymbox{\hyperlink{avl_8cpp_source_l00292}{292}} of file \doxymbox{\hyperlink{avl_8cpp_source}{avl.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00293\ \{}
+\DoxyCodeLine{00294\ \ \ \ \ eliminarArbol(raiz);}
+\DoxyCodeLine{00295\ \}}
+
+\end{DoxyCode}
+
+
+\label{doc-func-members}
+\Hypertarget{class_arbol_avl_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_arbol_avl_af0773fee1fe8f47151a74e2a900cb773}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}!arbolVacio@{arbolVacio}}
+\index{arbolVacio@{arbolVacio}!ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{arbolVacio()}{arbolVacio()}}
+{\footnotesize\ttfamily \label{class_arbol_avl_af0773fee1fe8f47151a74e2a900cb773} 
+template$<$typename T$>$ \\
+bool \doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}}$<$ T $>$::\+arbol\+Vacio (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Confirma si hay o no nodos existentes en el árbol. 
+
+Si el árbol está vacío, regresa verdadero, de lo contrario, regresa falso. 
+
+Definition at line \doxymbox{\hyperlink{avl_8cpp_source_l00306}{306}} of file \doxymbox{\hyperlink{avl_8cpp_source}{avl.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00307\ \{}
+\DoxyCodeLine{00308\ \ \ \ \ \textcolor{keywordflow}{return}\ raiz\ ==\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00309\ \}}
+
+\end{DoxyCode}
+\Hypertarget{class_arbol_avl_ac2bb4864bdaefd4899e52fdf874d59d9}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}!insertarNodo@{insertarNodo}}
+\index{insertarNodo@{insertarNodo}!ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{insertarNodo()}{insertarNodo()}}
+{\footnotesize\ttfamily \label{class_arbol_avl_ac2bb4864bdaefd4899e52fdf874d59d9} 
+template$<$typename T$>$ \\
+void \doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}}$<$ T $>$::\+insertar\+Nodo (\begin{DoxyParamCaption}\item[{const T \&}]{dato}{}\end{DoxyParamCaption})}
+
+
+
+Agrega un nuevo nodo con un valor determinado. 
+
+Inserta un nuevo nodo, que guarda un valor, al árbol, utilizando la función privada de inserción. Si el árbol se llega a desbalancear, se actualiza el puntero de la raiz al nuevo nodo principal de la estructura, junto con la inserción del nodo. 
+\begin{DoxyParams}{Parameters}
+{\em x} & Ea \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{avl_8cpp_source_l00322}{322}} of file \doxymbox{\hyperlink{avl_8cpp_source}{avl.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00323\ \{}
+\DoxyCodeLine{00324\ \ \ \ \ raiz\ =\ insertarNodo(raiz,\ \doxymbox{\hyperlink{class_arbol_avl}{dato}});}
+\DoxyCodeLine{00325\ \}}
+
+\end{DoxyCode}
+\Hypertarget{class_arbol_avl_ae84e9cbb54aea675486dbbcd0e80d21e}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}!ordenIn@{ordenIn}}
+\index{ordenIn@{ordenIn}!ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ordenIn()}{ordenIn()}}
+{\footnotesize\ttfamily \label{class_arbol_avl_ae84e9cbb54aea675486dbbcd0e80d21e} 
+template$<$typename T$>$ \\
+void \doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}}$<$ T $>$::\+orden\+In (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Imprime el recorrido in-\/orden de los nodos del árbol. 
+
+Utilizando la función privada para el recorrido in-\/orden, la consola imprime los elementos y la raíz del árbol siguiendo dicho orden. 
+\begin{DoxyParams}{Parameters}
+{\em x} & Ea \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{avl_8cpp_source_l00337}{337}} of file \doxymbox{\hyperlink{avl_8cpp_source}{avl.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00338\ \{}
+\DoxyCodeLine{00339\ \ \ \ \ \doxymbox{\hyperlink{class_arbol_avl_ae84e9cbb54aea675486dbbcd0e80d21e}{ordenIn}}(raiz);}
+\DoxyCodeLine{00340\ \}}
+
+\end{DoxyCode}
+\Hypertarget{class_arbol_avl_ac1c7b08fd62bf7d5054b85c5b9316d82}\index{ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}!verArbol@{verArbol}}
+\index{verArbol@{verArbol}!ArbolAvl$<$ T $>$@{ArbolAvl$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{verArbol()}{verArbol()}}
+{\footnotesize\ttfamily \label{class_arbol_avl_ac1c7b08fd62bf7d5054b85c5b9316d82} 
+template$<$typename T$>$ \\
+void \doxymbox{\hyperlink{class_arbol_avl}{Arbol\+Avl}}$<$ T $>$::\+ver\+Arbol (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Imprime la representación visual del árbol. 
+
+Utilizando la función privada de visualización del árbol, la consola imprime la representación gráfica de los elementos y la raíz del árbol. 
+\begin{DoxyParams}{Parameters}
+{\em x} & Ea \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{avl_8cpp_source_l00352}{352}} of file \doxymbox{\hyperlink{avl_8cpp_source}{avl.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00353\ \{}
+\DoxyCodeLine{00354\ \ \ \ \ \doxymbox{\hyperlink{class_arbol_avl_ac1c7b08fd62bf7d5054b85c5b9316d82}{verArbol}}(raiz,\ 0);}
+\DoxyCodeLine{00355\ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+headers/\+\doxymbox{\hyperlink{avl_8h}{avl.\+h}}\item 
+src/\+\doxymbox{\hyperlink{avl_8cpp}{avl.\+cpp}}\end{DoxyCompactItemize}

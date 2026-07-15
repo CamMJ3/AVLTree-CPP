@@ -1,0 +1,37 @@
+\chapter{Análisis }
+\hypertarget{_an_xC3_xA1lisis}{}\label{_an_xC3_xA1lisis}\index{Análisis@{Análisis}}
+Reflexión teórica y Análisis comparativo del programa.\hypertarget{_an_xC3_xA1lisis_Cuestiones}{}\doxysection{\texorpdfstring{Cuestiones}{Cuestiones}}\label{_an_xC3_xA1lisis_Cuestiones}
+En este apartado se responden las siguientes cuestiones...
+
+1) Explique el factor de equilibrio (balance factor) y cómo se utiliza para disparar las rotaciones.
+
+2) Describa la diferencia de rendimiento entre un ABB desbalanceado O(n) y un AVL balanceado O(log n).\hypertarget{_an_xC3_xA1lisis_fact_balance}{}\doxysection{\texorpdfstring{Uso del factor de balance (balance factor)}{Uso del factor de balance (balance factor)}}\label{_an_xC3_xA1lisis_fact_balance}
+1) El factor de equilibrio, para un nodo específico, hace referencia a la diferencia de álturas entre su subárbol izquierdo y su subárbol derecho, lo cual a su vez permite determinar si el árbol AVL se encuentra en equilibrio o necesita de una rotación. Dado el caso que el factor de equilibrio sea igual a 0, el árbol se encuentra perfectamente equilibrado. De lo contrario, se presentan tres casos:\+
+
+
+\begin{DoxyItemize}
+\item Si el factor de balance es igual a 1, está cargado en el lado izquierdo.
+\item Si es factor de balance es igual a -\/1, está cargado en el lado derecho.
+\item Si el factor de balance no se encuentra en el rango de \+[-\/1, 1]\+, el árbol rotará según el lado más pesado.
+\end{DoxyItemize}
+
+Es a partir del factor de balance que se siguen las rotaciones de LL, LR, RR, RL, que se muestran a continuación:\+
+
+
+\begin{DoxyItemize}
+\item Caso LL = Tanto el nodo desbalanceado del subárbol izquierdo como su hijo izquierdo se encuentran desaquilibrados, por lo que se rota el árbol a la derecha.
+\item Caso LR = El nodo con desbalanceo tiene carga en el lado izquierda, pero su hijo izquierdo también tiene carga a la derecha. Se hace primero la rotación a la izquierda en el hijo izquierdo del nodo desaquilibrado y después se hace la rotación a la derecha en el nodo desaquilibrado.
+\item Caso RR = Tanto el nodo desbalanceado del subárbol derecho como su hijo derecho se encuentran desaquilibrados, por lo que se rota el árbol a la izquierda.
+\item Caso RL = El nodo con desbalanceo tiene carga en el lado derecho, pero su hijo derecho también tiene carga a la izquierda. Se hace primero la rotación a la derecha en el hijo derecho del nodo desaquilibrado y después se hace la rotación a la izquierda en el nodo desaquilibrado.
+\end{DoxyItemize}\hypertarget{_an_xC3_xA1lisis_dif_rend}{}\doxysection{\texorpdfstring{Diferencia en rendimientos entre un árbol ABB y un árbol AVL}{Diferencia en rendimientos entre un árbol ABB y un árbol AVL}}\label{_an_xC3_xA1lisis_dif_rend}
+2) Primero, se debe tomar en cuenta la complejidad algorítmica de ambos árboles.
+
+
+\begin{DoxyItemize}
+\item Un árbol binario de búsqueda (ABB) normal tiene una complejidad algorítmica de O(n).
+\item Un árbol AVL (de Aldelson-\/\+Velsky y Landis) tiene una complejidad algorítmica de O(log n).
+\end{DoxyItemize}
+
+Un ABB inserta los nodos sin un algoritmo que evalúe el balanceo de la estructura a partir de un factor de balanceo, debido a esto, la posibilidad de crear una estructura similar a una lista ligada se vuelve certera, ya que si se insertan nodos siempre mayores o menores al nodo raíz, un único lado del árbol se expanderá considerablemente. De aquí se encuentra la razón de su complejidad O(n) en el caso que se desea buscar un dato al final de la estructura, que implica recorrerla completamente (peor de los casos).
+
+Un arbol AVL, gracias al uso del factor de balanceo y las rotaciones simples o dobles, asegura que la diferencia de alturas entre ambos subárboles no supere el rango aceptable de \+[-\/1, 1]\+, sin embargo, el factor de balanceo más deseado es de 0. En cualquier caso de inserción, el árbol se autoequilibra, actualizando el nodo raíz del árbol con las rotaciones que se realicen. Dado el caso de hacer una búsqueda, este proceso se facilita a buscar en único lado del árbol basándose en el nodo raíz, lo que la categoriza con una complejidad O(log n) en el peor de los casos. 

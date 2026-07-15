@@ -1,0 +1,139 @@
+\doxysection{Nodo\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{class_nodo}{}\label{class_nodo}\index{Nodo$<$ T $>$@{Nodo$<$ T $>$}}
+
+
+{\ttfamily \+\#include $<$nodo.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_nodo_a0a55215320d3e7f8fbfb80e2dea706b4}{Nodo}} (const T \&dato)
+\begin{DoxyCompactList}\small\item\em Inicializa el nodo con un valor, estableciendo sus punteros a nullptr. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+T \doxymbox{\hyperlink{class_nodo_a613ab6486fc4e6af9aff4509412944b4}{valor}}
+\begin{DoxyCompactList}\small\item\em Valor asignado al nodo. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_nodo_a9907dffc54a864d04e07fc826bf82759}{nodo\+\_\+izq}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_nodo}{Nodo} correspondiente al subárbol o lado izquierdo. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$ \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_nodo_abd01d6cbc8d4cb90ffd7dc64d60647b6}{nodo\+\_\+der}}
+\begin{DoxyCompactList}\small\item\em \doxylink{class_nodo}{Nodo} correspondiente al subárbol o lado derecho. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_nodo_ab88a847b6fd3c13d221debc2d25968c2}{altura}}
+\begin{DoxyCompactList}\small\item\em Determina la altura del árbol AVL. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class Nodo$<$ T $>$}
+
+
+Definition at line \doxymbox{\hyperlink{nodo_8h_source_l00012}{12}} of file \doxymbox{\hyperlink{nodo_8h_source}{nodo.\+h}}.
+
+
+
+\label{doc-constructors}
+\Hypertarget{class_nodo_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_nodo_a0a55215320d3e7f8fbfb80e2dea706b4}\index{Nodo$<$ T $>$@{Nodo$<$ T $>$}!Nodo@{Nodo}}
+\index{Nodo@{Nodo}!Nodo$<$ T $>$@{Nodo$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Nodo()}{Nodo()}}
+{\footnotesize\ttfamily \label{class_nodo_a0a55215320d3e7f8fbfb80e2dea706b4} 
+template$<$typename T$>$ \\
+\doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$::\+\+Nodo (\begin{DoxyParamCaption}\item[{const T \&}]{dato}{}\end{DoxyParamCaption})}
+
+
+
+Inicializa el nodo con un valor, estableciendo sus punteros a nullptr. 
+
+Al inicializar el nodo, se le asigna un valor dado por el usuario, mientras que los punteros al nodo izquierdo y derechos son establecidos a nullptr. Finalmente, su altura será de 1 al utilizar un nivel del árbol.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dato} & Valor a guardar en el nodo. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{nodo_8cpp_source_l00023}{23}} of file \doxymbox{\hyperlink{nodo_8cpp_source}{nodo.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00024\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \doxymbox{\hyperlink{class_nodo_a613ab6486fc4e6af9aff4509412944b4}{valor}}\ =\ \doxymbox{\hyperlink{class_nodo}{dato}};}
+\DoxyCodeLine{00026\ \ \ \ \ \doxymbox{\hyperlink{class_nodo_a9907dffc54a864d04e07fc826bf82759}{nodo\_izq}}\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00027\ \ \ \ \ \doxymbox{\hyperlink{class_nodo_abd01d6cbc8d4cb90ffd7dc64d60647b6}{nodo\_der}}\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00028\ \ \ \ \ \doxymbox{\hyperlink{class_nodo_ab88a847b6fd3c13d221debc2d25968c2}{altura}}\ =\ 1;}
+\DoxyCodeLine{00029\ \}}
+
+\end{DoxyCode}
+
+
+\label{doc-variable-members}
+\Hypertarget{class_nodo_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_nodo_ab88a847b6fd3c13d221debc2d25968c2}\index{Nodo$<$ T $>$@{Nodo$<$ T $>$}!altura@{altura}}
+\index{altura@{altura}!Nodo$<$ T $>$@{Nodo$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{altura}{altura}}
+{\footnotesize\ttfamily \label{class_nodo_ab88a847b6fd3c13d221debc2d25968c2} 
+template$<$typename T$>$ \\
+int \doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$::\+altura}
+
+
+
+Determina la altura del árbol AVL. 
+
+
+
+Definition at line \doxymbox{\hyperlink{nodo_8h_source_l00018}{18}} of file \doxymbox{\hyperlink{nodo_8h_source}{nodo.\+h}}.
+
+\Hypertarget{class_nodo_abd01d6cbc8d4cb90ffd7dc64d60647b6}\index{Nodo$<$ T $>$@{Nodo$<$ T $>$}!nodo\_der@{nodo\_der}}
+\index{nodo\_der@{nodo\_der}!Nodo$<$ T $>$@{Nodo$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{nodo\_der}{nodo\_der}}
+{\footnotesize\ttfamily \label{class_nodo_abd01d6cbc8d4cb90ffd7dc64d60647b6} 
+template$<$typename T$>$ \\
+\doxymbox{\hyperlink{class_nodo}{Nodo}}$<$T$>$\texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$::\+nodo\+\_\+der}
+
+
+
+\doxylink{class_nodo}{Nodo} correspondiente al subárbol o lado derecho. 
+
+
+
+Definition at line \doxymbox{\hyperlink{nodo_8h_source_l00017}{17}} of file \doxymbox{\hyperlink{nodo_8h_source}{nodo.\+h}}.
+
+\Hypertarget{class_nodo_a9907dffc54a864d04e07fc826bf82759}\index{Nodo$<$ T $>$@{Nodo$<$ T $>$}!nodo\_izq@{nodo\_izq}}
+\index{nodo\_izq@{nodo\_izq}!Nodo$<$ T $>$@{Nodo$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{nodo\_izq}{nodo\_izq}}
+{\footnotesize\ttfamily \label{class_nodo_a9907dffc54a864d04e07fc826bf82759} 
+template$<$typename T$>$ \\
+\doxymbox{\hyperlink{class_nodo}{Nodo}}$<$T$>$\texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$::\+nodo\+\_\+izq}
+
+
+
+\doxylink{class_nodo}{Nodo} correspondiente al subárbol o lado izquierdo. 
+
+
+
+Definition at line \doxymbox{\hyperlink{nodo_8h_source_l00016}{16}} of file \doxymbox{\hyperlink{nodo_8h_source}{nodo.\+h}}.
+
+\Hypertarget{class_nodo_a613ab6486fc4e6af9aff4509412944b4}\index{Nodo$<$ T $>$@{Nodo$<$ T $>$}!valor@{valor}}
+\index{valor@{valor}!Nodo$<$ T $>$@{Nodo$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{valor}{valor}}
+{\footnotesize\ttfamily \label{class_nodo_a613ab6486fc4e6af9aff4509412944b4} 
+template$<$typename T$>$ \\
+T \doxymbox{\hyperlink{class_nodo}{Nodo}}$<$ T $>$::\+valor}
+
+
+
+Valor asignado al nodo. 
+
+
+
+Definition at line \doxymbox{\hyperlink{nodo_8h_source_l00015}{15}} of file \doxymbox{\hyperlink{nodo_8h_source}{nodo.\+h}}.
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+headers/\+\doxymbox{\hyperlink{nodo_8h}{nodo.\+h}}\item 
+src/\+\doxymbox{\hyperlink{nodo_8cpp}{nodo.\+cpp}}\end{DoxyCompactItemize}
